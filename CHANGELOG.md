@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.3](https://github.com/omerfsen/nvidia-nvsentinel-mcp/compare/v0.5.2...v0.5.3) (2026-12-21)
+
+
+### Bug fixes
+
+* **deps:** bump Go to 1.27.5 and golang.org/x/net to 0.64.0 ([#27](https://github.com/omerfsen/nvidia-nvsentinel-mcp/issues/27)) ([1b3efc0](https://github.com/omerfsen/nvidia-nvsentinel-mcp/commit/1b3efc0337a8d9e3aa01c6fbb0193f5b9a3c7f9e))
+
 ## [0.5.2](https://github.com/omerfsen/nvidia-nvsentinel-mcp/compare/v0.5.1...v0.5.2) (2026-11-11)
 
 
