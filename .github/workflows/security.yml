@@ -23,7 +23,7 @@ on:
     branches: [main]
   # New advisories appear without a code change.
   schedule:
-    - cron: "23 5 * * 1"
+    - cron: "23 5 1 * *"
   workflow_dispatch:
 
 # Nothing by default; each job asks for what it needs.
